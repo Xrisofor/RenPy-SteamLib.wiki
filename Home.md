@@ -1,6 +1,6 @@
 # Welcome to the RenPy SteamLib Wiki!
 
-This wiki provides comprehensive documentation for **RenPy SteamLib** — a helper library designed to facilitate fast and easy integration of Steam API features into Ren'Py projects.
+This wiki provides comprehensive documentation for **RenPy SteamLib** - a helper library designed to facilitate fast and easy integration of Steam API features into Ren'Py projects.
 
 ## What’s Inside?
 ### 🏆 Leaderboards

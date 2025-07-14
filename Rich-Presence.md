@@ -14,12 +14,12 @@ get_persona_state() | Gets the current status of the player (for example, online
 ```renpy
 init python:
     # Set the Rich Presence status
-    _steamlib.set_rich_presence("status", "Chapter 1: Beginning")
+    _steamlib.friends.set_rich_presence("status", "Chapter 1: Beginning")
 
     # Clear the status when exiting the game
-    _steamlib.clear_rich_presence()
+    _steamlib.friends.clear_rich_presence()
 
     # Get the current status of the player
-    state = _steamlib.get_persona_state()
+    state = _steamlib.friends.get_persona_state()
     renpy.notify("Current persona state: {}".format(state))
 ```

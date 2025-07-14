@@ -17,11 +17,11 @@ upload_leaderboard_score(leaderboard, score) | Uploads the current user's score 
 ```renpy
 init python:
     # Try to find or create a leaderboard
-    leaderboard = _steamlib.find_or_create_leaderboard("Chapter1Score")
+    leaderboard = _steamlib.user_stats.find_or_create_leaderboard("Chapter1Score")
 
     # Upload a score (e.g. 2500 points)
     if leaderboard:
-        result = _steamlib.upload_leaderboard_score(leaderboard, 2500)
+        result = _steamlib.user_stats.upload_leaderboard_score(leaderboard, 2500)
         if result and result.m_bSuccess:
             renpy.notify("Score uploaded to leaderboard!")
 ```

@@ -1,4 +1,4 @@
-# 🏆 Steam Workshop
+# 🛠️ Steam Workshop
 RenPy SteamLib provides a set of wrapper functions to work with the **Steam Workshop** via the `SteamUGC`. These functions allow your game to create, update, query, and manage Workshop items such as mods, levels, or other user-generated content.
 
 # 🔧 Available Functions
